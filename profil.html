@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Desa Manjung</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <style>
+        /* Efek hover untuk struktur pemerintahan */
+        .struktur-tree .bpd,
+        .struktur-tree .kades,
+        .struktur-tree .sekretariat,
+        .struktur-tree .kasi,
+        .struktur-tree .row-staff span {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .struktur-tree .bpd:hover,
+        .struktur-tree .kades:hover,
+        .struktur-tree .sekretariat:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(45, 106, 79, 0.2);
+        }
+        
+        .struktur-tree .kasi:hover,
+        .struktur-tree .row-staff span:hover {
+            transform: translateY(-3px);
+            background: var(--primary-light);
+            color: white;
+        }
+        
+        /* Animasi untuk visi misi & animated card */
+        .visi-misi-card, .animated-card {
+            transition: all 0.35s ease;
+        }
+        
+        .visi-misi-card:hover, .animated-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px -12px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><img src="assets/img/logo_desa.png" alt="Logo"><span>Desa Manjung</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="unduhan.html">Unduhan</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container">
+        <!-- Banner Balai Desa -->
+        <img src="assets/img/balai_desa_manjung.jpeg" alt="Balai Desa Manjung" style="width:100%; border-radius: 1.5rem; margin-bottom: 2rem; max-height: 380px; object-fit: cover; box-shadow: var(--shadow);">
+
+        <!-- Visi Misi dengan efek gerak -->
+        <div class="visi-misi-card">
+            <h2>🌱 Visi & Misi</h2>
+            <p><strong>Visi:</strong> "Terwujudnya Desa Manjung yang Maju, Berbudaya, dan Berdaya Saing Berbasis Potensi Lokal."</p>
+            <p style="margin-top: 1rem;"><strong>Misi:</strong> Mengembangkan industri soun, meningkatkan kualitas SDM, digitalisasi pelayanan desa, dan melestarikan budaya.</p>
+        </div>
+
+        <!-- Sejarah & Geografis dengan efek hover gerak -->
+        <div class="animated-card">
+            <h2>📜 Sejarah & Geografis</h2>
+            <p>Manjung adalah desa di kecamatan Ngawen, Klaten. Berbatasan dengan Gatak (utara), Senden (timur), Karanglo (selatan), Duwet (barat). Terdiri dari <strong>10 RW dan 32 RT</strong> yang terbagi dusun I dan dusun II.</p>
+            <p style="margin-top: 1rem;"><strong>🌾 Pelopor Soun:</strong> Bapak Slamet Somo Suwito sejak 1965 yang memulai usaha soun dari peralatan sederhana hingga menjadi sentra industri kebanggaan desa. Beliau dijuluki sebagai pelopor soun di Desa Manjung.</p>
+            
+            <h3 style="margin-top: 1.5rem;">📊 Komposisi Penduduk</h3>
+            <ul style="margin-left: 1rem; line-height: 1.8;">
+                <li>👨 Laki-laki: 2.014 jiwa | 👩 Perempuan: 1.973 jiwa</li>
+                <li>🧑 Usia Produktif 15-65 tahun: 2.530 orang</li>
+                <li>🎓 Tamat SMA/SMU: 1.364 orang | S1: 185 orang</li>
+                <!-- PRASARANA KESEHATAN & SARANA IBADAH SUDAH DIHAPUS DARI SINI -->
+            </ul>
+
+            <h3 style="margin-top: 1.5rem;">🏭 Sentra Industri Soun</h3>
+            <p>Desa Manjung terkenal sebagai sentra industri soun. Sebagian besar industri soun berskala home industri dan berjalan secara turun-temurun. Terdapat lebih dari <strong>60 industri soun</strong> di Desa Manjung. Ciri khas soun dari Desa Manjung menggunakan bahan baku dari tepung aren yang memiliki kualitas dan rasa lebih baik daripada sagu.</p>
+            
+            <p style="margin-top: 1rem;"><strong>Alat produksi:</strong> Dulu menggunakan nampan bambu dan kaleng bekas, kini menggunakan seng dengan bingkai bambu serta peralatan semi-mesin yang lebih efisien.</p>
+        </div>
+
+        <!-- Struktur Pemerintahan -->
+        <div class="struktur">
+            <h2>🏛️ Struktur Pemerintahan Desa Manjung</h2>
+            <div class="struktur-tree">
+                <div class="bpd">Badan Permusyawaratan Desa (BPD)</div>
+                <div class="kades">Kepala Desa Manjung</div>
+                <div class="sekretariat">Sekretariat Desa
+                    <div class="row-staff"><span>🗂️ Kepala Urusan Keuangan</span><span>📋 Kepala Urusan Umum & Perencanaan</span></div>
+                </div>
+                <div class="row-staff">
+                    <div class="kasi">⚙️ Kepala Seksi Pemerintahan</div>
+                    <div class="kasi">🤝 Kepala Seksi Kesejahteraan & Pelayanan</div>
+                </div>
+                <div class="row-staff">
+                    <div class="kasi">🏘️ Kepala Dusun I</div>
+                    <div class="kasi">🏘️ Kepala Dusun II</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SARANA & PRASARANA DESA - TETAP ADA (TIDAK DIHAPUS) -->
+        <div class="animated-card" style="margin-top: 1rem;">
+            <h2>🏫 Sarana & Prasarana Desa</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
+                <div>
+                    <h3>🏥 Kesehatan</h3>
+                    <ul><li>Puskesmas: Ada</li><li>Poskesdes: 1 unit</li><li>UKBM: 5 unit</li></ul>
+                </div>
+                <div>
+                    <h3>📚 Pendidikan</h3>
+                    <ul><li>PAUD: Ada</li><li>TK: Ada</li><li>SD: Ada</li></ul>
+                </div>
+                <div>
+                    <h3>🕌 Ibadah</h3>
+                    <ul><li>Masjid: 8</li><li>Musala: 3</li><li>Gereja: 1</li><li>Pura: 1</li></ul>
+                </div>
+                <div>
+                    <h3>🎨 Umum</h3>
+                    <ul><li>Olahraga: 1</li><li>Kesenian: 2</li><li>Balai Pertemuan: 1</li></ul>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>© 2026 Pemerintah Desa Manjung - Portal Informasi Resmi</p>
+    </footer>
+</body>
+</html>

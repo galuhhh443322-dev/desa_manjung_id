@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unduhan Dokumen Desa</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <style>
+        /* tambahan style untuk tampilan seperti foto */
+        .unduhan-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        .download-card {
+            background: white;
+            border-radius: 1.5rem;
+            padding: 1.8rem;
+            width: 320px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(116, 198, 157, 0.3);
+        }
+        .download-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -12px rgba(0, 0, 0, 0.15);
+        }
+        .download-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        .download-card h3 {
+            color: var(--primary);
+            margin-bottom: 0.75rem;
+            font-size: 1.4rem;
+        }
+        .download-desc {
+            color: #4a6741;
+            font-size: 0.9rem;
+            margin-bottom: 0.75rem;
+        }
+        .file-info {
+            background: #f0f7ec;
+            padding: 0.5rem;
+            border-radius: 2rem;
+            font-size: 0.8rem;
+            color: #2d6a4f;
+            margin: 1rem 0;
+            display: inline-block;
+            width: auto;
+            padding: 0.4rem 1rem;
+        }
+        .btn-download {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 0.7rem 1.8rem;
+            border-radius: 3rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.25s;
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+        }
+        .btn-download:hover {
+            background: var(--primary-light);
+            transform: scale(1.02);
+        }
+        .info-kontak {
+            background: #eaf6e3;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><img src="assets/img/logo_desa.png" alt="Logo"><span>Desa Manjung</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="unduhan.html">Unduhan</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container" style="text-align: center;">
+        <h1 style="color: var(--primary);">📄 Arsip & Informasi Desa</h1>
+        <p style="margin-bottom: 2rem;">Unduh flyer event dan pengumuman resmi Desa Manjung</p>
+
+        <div class="unduhan-grid">
+            <!-- Kartu Flyer Event -->
+            <div class="download-card">
+                <div class="download-icon">🎉</div>
+                <h3>Flyer Event Desa</h3>
+                <div class="download-desc">Promosi kegiatan Desa Manjung</div>
+                <div class="file-info">📄 Format: JPG | Ukuran: ~600KB</div>
+                <div>
+                    <button class="btn-download" onclick="downloadFile('assets/img/flyer_desa.jpg', 'flyer_event_desa.jpg', 'Flyer Event')">Download Flyer</button>
+                </div>
+            </div>
+
+            <!-- Kartu Pengumuman Resmi -->
+            <div class="download-card">
+                <div class="download-icon">📢</div>
+                <h3>Pengumuman Resmi</h3>
+                <div class="download-desc">Dokumen pengumuman kegiatan dan informasi desa</div>
+                <div class="file-info">📄 Format: PDF | Ukuran: ~200KB</div>
+                <div>
+                    <button class="btn-download" onclick="downloadFile('assets/surat/pengumuman.pdf', 'pengumuman_desa.pdf', 'PDF Pengumuman')">Download PDF</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- INFORMASI KONTAK (tetap seperti sebelumnya) -->
+        <div class="info-kontak">
+            <h3 style="color: var(--primary); margin-bottom: 0.8rem;">📞 Informasi Kontak</h3>
+            <p>🌐 Website resmi: <strong>www.desa_manjung_id</strong></p>
+            <p>📞 Telepon: <strong>(0812) 345678</strong></p>
+            <p>📮 Kode Pos: <strong>57466</strong> | Kecamatan Ngawen, Kabupaten Klaten, Jawa Tengah</p>
+        </div>
+    </main>
+    <footer>
+        <p>© Unduhan Resmi Desa Manjung - Dokumen dapat diunduh kapan saja</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Desa Manjung | Beranda</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <style>
+        /* Container flex untuk ringkasan data + QR code */
+        .data-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin: 2rem 0;
+            align-items: stretch;
+        }
+        
+        .data-summary {
+            flex: 2;
+            min-width: 250px;
+            background: white;
+            border-radius: 1.5rem;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+        }
+        
+        .qr-container {
+            flex: 1;
+            min-width: 200px;
+            background: white;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            box-shadow: var(--shadow);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .qr-container:hover {
+            transform: translateY(-5px);
+        }
+        
+        .qr-code {
+            width: 180px;
+            height: 180px;
+            object-fit: contain;
+            margin: 1rem 0;
+        }
+        
+        .qr-text {
+            color: var(--primary);
+            font-size: 0.85rem;
+            margin-top: 0.5rem;
+        }
+        
+        .qr-text a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .qr-text a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .data-wrapper {
+                flex-direction: column;
+            }
+            .qr-code {
+                width: 150px;
+                height: 150px;
+            }
+        }
+
+        /* ========== ANIMASI UNTUK TEKS DESKRIPSI HERO (EMOJI TETAP WARNA ASLI) ========== */
+        .hero p {
+            animation: softPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes softPulse {
+            0%, 100% {
+                text-shadow: 0 0 0px rgba(45, 106, 79, 0);
+            }
+            50% {
+                text-shadow: 0 0 8px rgba(116, 198, 157, 0.5);
+            }
+        }
+
+        /* Teks saja yang kena efek shine, emoji tidak */
+        .animated-text {
+            display: inline-block;
+            background: linear-gradient(90deg, #2d6a4f, #74c69d, #2d6a4f);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: shine 3s linear infinite, fadeInUp 0.8s ease-out;
+        }
+
+        @keyframes shine {
+            0% {
+                background-position: 0% center;
+            }
+            100% {
+                background-position: 200% center;
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Emoji tetap warna asli */
+        .hero-emoji {
+            display: inline-block;
+            animation: fadeInUp 0.8s ease-out;
+        }
+        /* ========== END ANIMASI ========== */
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="assets/img/logo_desa.png" alt="Logo Desa Manjung">
+                <span>Desa Manjung</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="unduhan.html">Unduhan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Selamat Datang di Desa Manjung</h1>
+            <p>
+                <span class="hero-emoji">🌾</span> 
+                <span class="animated-text">Desa wisata budaya, sentra industri soun, dan pusat pertanian berkelanjutan di Kecamatan Ngawen, Klaten.</span> 
+                <span class="hero-emoji">🌾</span>
+            </p>
+        </section>
+
+        <!-- 4 Potensi Unggulan -->
+        <h2 style="color: var(--primary); margin-bottom: 1rem;">✨ Potensi Desa Manjung</h2>
+        <div class="grid-4">
+            <div class="card">
+                <img class="card-img" src="assets/img/industri_soun.jpeg" alt="Industri Soun">
+                <div class="card-content"><h3>Industri Soun</h3><p>Lebih dari 60 home industri soun berkualitas dari tepung aren.</p></div>
+            </div>
+            <div class="card">
+                <img class="card-img" src="assets/img/pertanian.jpeg" alt="Pertanian">
+                <div class="card-content"><h3>Pertanian</h3><p>Lahan subur produktif, komoditas unggulan desa.</p></div>
+            </div>
+            <div class="card">
+                <img class="card-img" src="assets/img/desa_cerdas.jpeg" alt="Desa Cerdas">
+                <div class="card-content"><h3>Desa Cerdas</h3><p>Program digitalisasi pendidikan & pemberdayaan masyarakat.</p></div>
+            </div>
+            <div class="card">
+                <img class="card-img" src="assets/img/potensi_wisata.jpeg" alt="Wisata Desa">
+                <div class="card-content"><h3>Potensi Wisata</h3><p>Budaya, home industri, dan keindahan pedesaan.</p></div>
+            </div>
+        </div>
+
+        <!-- ========== RINGKASAN DATA DESA + QR CODE SAMPING ========== -->
+        <div class="data-wrapper">
+            <!-- Bagian Ringkasan Data Desa -->
+            <div class="data-summary">
+                <h2 style="margin-bottom: 1.5rem; color: var(--primary);">📊 Ringkasan Data Desa</h2>
+                
+                <div style="margin-bottom: 1.25rem;">
+                    <p style="margin-bottom: 0.75rem;"><strong style="font-size: 1.05rem;">🌾 Luas & Penduduk:</strong> 131,66 ha | 3.987 jiwa | 32 RT / 10 RW</p>
+                    <p style="margin-bottom: 0.75rem;"><strong style="font-size: 1.05rem;">👥 Mayoritas pekerjaan:</strong> Buruh harian lepas & industri rumahan soun</p>
+                </div>
+                
+                <div style="margin-bottom: 1.25rem;">
+                    <p style="margin-bottom: 0.75rem;"><strong style="font-size: 1.05rem;">🎓 Pendidikan (tertamat):</strong></p>
+                    <p style="margin-left: 1.2rem; margin-bottom: 0.25rem;">✓ SD: 781 orang &nbsp;&nbsp; ✓ SMP: 583 orang &nbsp;&nbsp; ✓ SMA/SMU: 1.364 orang</p>
+                    <p style="margin-left: 1.2rem;">✓ S1: 185 orang &nbsp;&nbsp; ✓ S2: 9 orang</p>
+                </div>
+                
+                <div style="margin-bottom: 0.5rem;">
+                    <p style="margin-bottom: 0.75rem;"><strong style="font-size: 1.05rem;">🕌 Agama:</strong> Islam (3.312) | Kristen (163) | Katolik (447) | Hindu (65)</p>
+                </div>
+                
+                <p style="margin-top: 1.2rem; font-style: italic; color: #4a6e4a; border-top: 1px solid #dcf0d5; padding-top: 1rem;">Sumber: Wikipedia & Monografi Desa Manjung</p>
+            </div>
+            
+            <!-- Bagian QR Code -->
+            <div class="qr-container">
+                <h3 style="color: var(--primary); margin-bottom: 0.5rem;">📱 Scan QR Code</h3>
+                <p style="font-size: 0.85rem; color: #5a7a5a; margin-bottom: 0.5rem;">Kunjungi website resmi kami</p>
+                <img class="qr-code" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fgaluhhh443322-dev.github.io%2Fdesa_manjung_id%2F" alt="QR Code Website Desa Manjung">
+                <div class="qr-text">
+                    <a href="https://galuhhh443322-dev.github.io/desa_manjung_id/" target="_blank">desa_manjung_id</a>
+                </div>
+                <p style="font-size: 0.7rem; color: #8aa88a; margin-top: 0.75rem;">Arahkan kamera HP untuk scan</p>
+            </div>
+        </div>
+        <!-- ========== END RINGKASAN DATA DESA + QR CODE ========== -->
+
+        <!-- ========== MAP DESA MANJUNG ========== -->
+        <div class="map-container" style="margin: 3rem 0;">
+            <div class="map-card" style="max-width: 100%; padding: 1.5rem;">
+                <h3 style="margin-bottom: 1rem; font-size: 1.4rem;">📍 Peta Lokasi Desa Manjung</h3>
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.4183374133535!2d110.585717!3d-7.653142!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a5b35b7b7b7b7%3A0x7b7b7b7b7b7b7b7b!2sManjung%2C%20Ngawen%2C%20Klaten!5e0!3m2!1sen!2sid!4v1690000000000!5m2!1sen!2sid" 
+                    allowfullscreen="" 
+                    loading="lazy"
+                    style="width: 100%; height: 400px; border-radius: 1rem; border: none;">
+                </iframe>
+                <p style="margin-top: 12px; font-size: 0.95rem;">Kec. Ngawen, Kab. Klaten, Jawa Tengah</p>
+            </div>
+        </div>
+        <!-- ========== END MAP ========== -->
+    </main>
+    <footer>
+        <p>© 2026 Pemerintah Desa Manjung - Portal Informasi Resmi</p>
+    </footer>
+</body>
+</html>

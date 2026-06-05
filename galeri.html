@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Desa Manjung</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <style>
+        /* Efek hover untuk galeri item - SAMA seperti card di beranda */
+        .gallery-item {
+            background: var(--bg-card);
+            backdrop-filter: blur(4px);
+            border-radius: 1.5rem;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.35s ease;
+            border: 1px solid rgba(116, 198, 157, 0.3);
+            cursor: pointer;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.15);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.03);
+        }
+
+        /* Caption & deskripsi */
+        .gallery-caption {
+            padding: 1rem 1rem 0.25rem 1rem;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--primary);
+        }
+
+        .gallery-desc {
+            padding: 0 1rem 1.2rem 1rem;
+            font-size: 0.9rem;
+            color: #2d5a3b;
+            line-height: 1.5;
+            border-top: 1px solid #e0ecdc;
+            margin-top: 0.25rem;
+        }
+
+        /* heading dengan border khas */
+        .section-heading {
+            color: var(--primary);
+            border-left: 6px solid var(--primary-light);
+            padding-left: 1rem;
+            margin: 2rem 0 1.5rem 0;
+            font-size: 1.6rem;
+        }
+
+        /* Pesan penutup */
+        .closing-message {
+            background: #eaf6e3;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            margin-top: 3rem;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .closing-message:hover {
+            transform: scale(1.01);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="assets/img/logo_desa.png" alt="Logo Desa Manjung">
+                <span>Desa Manjung</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="unduhan.html">Unduhan</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 style="text-align: center; color: var(--primary); margin-bottom: 0.5rem;">📸 Galeri Desa Manjung</h1>
+        <p style="text-align: center; margin-bottom: 2rem; color: #3b6e4a;">Potret kehidupan, tradisi, dan kebanggaan desa kami</p>
+
+        <!-- ========== KEGIATAN & TRADISI WARGA ========== -->
+        <h2 class="section-heading">🎉 Kegiatan & Tradisi Warga</h2>
+        <div class="gallery-grid">
+            <!-- 1. Konser -->
+            <div class="gallery-item">
+                <img src="assets/img/konser.jpeg" alt="Konser Desa">
+                <div class="gallery-caption">🎵 Konser Rakyat Manjung</div>
+                <div class="gallery-desc">Gelaran musik tahunan yang melibatkan pemuda desa dan seniman lokal. Acara ini mempererat tali persaudaraan serta menghidupkan ekonomi kreatif di malam hari.</div>
+            </div>
+            <!-- 2. Takbiran -->
+            <div class="gallery-item">
+                <img src="assets/img/takbiran.jpeg" alt="Takbiran">
+                <div class="gallery-caption">🕌 Malam Takbiran Idul Fitri</div>
+                <div class="gallery-desc">Warga berkumpul di masjid desa untuk mengumandangkan takbir, doa bersama, dan silaturahmi. Tradisi ini menjadi momen spiritual yang penuh kebersamaan.</div>
+            </div>
+            <!-- 3. Sadranan -->
+            <div class="gallery-item">
+                <img src="assets/img/sadranan.jpeg" alt="Sadranan">
+                <div class="gallery-caption">🌾 Tradisi Sadranan (Bersih Desa)</div>
+                <div class="gallery-desc">Upacara adat setiap bulan Ruwah sebagai bentuk syukur dan doa untuk keselamatan desa. Warga membawa tumpeng dan berziarah ke makam leluhur.</div>
+            </div>
+        </div>
+
+        <!-- ========== POTENSI UNGGULAN DESA ========== -->
+        <h2 class="section-heading">🏭 Potensi Unggulan Desa Manjung</h2>
+        <div class="gallery-grid">
+            <!-- 1. Produksi Soun -->
+            <div class="gallery-item">
+                <img src="assets/img/produksi_soun.jpeg" alt="Produksi Soun">
+                <div class="gallery-caption">🍜 Produksi Soun Aren</div>
+                <div class="gallery-desc">Lebih dari 60 home industri memproduksi soun berkualitas tinggi dari tepung aren. Prosesnya semi-mesin dan diwariskan turun-temurun sejak 1965.</div>
+            </div>
+            <!-- 2. Lahan Pertanian -->
+            <div class="gallery-item">
+                <img src="assets/img/lahan_pertanian.jpeg" alt="Lahan Pertanian">
+                <div class="gallery-caption">🌽 Lahan Pertanian Subur</div>
+                <div class="gallery-desc">Desa Manjung memiliki lahan produktif seluas 131 hektar. Komoditas unggulan seperti padi, jagung, dan sayuran menghidupi sebagian besar warga.</div>
+            </div>
+            <!-- 3. Home Industri -->
+            <div class="gallery-item">
+                <img src="assets/img/home_industri.jpeg" alt="Home Industri Soun">
+                <div class="gallery-caption">🏡 Home Industri Soun Keluarga</div>
+                <div class="gallery-desc">Suasana dapur produksi rumahan yang dikelola perempuan desa. Selain soun, ada juga olahan keripik dan camilan berbasis aren.</div>
+            </div>
+        </div>
+
+        <!-- Pesan penutup dengan efek hover ringan -->
+        <div class="closing-message">
+            <p>✨ <strong>Desa Manjung</strong> – Harmoni antara tradisi, inovasi, dan alam yang lestari. ✨</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Galeri Desa Manjung - Menginspirasi dari Pedesaan</p>
+    </footer>
+</body>
+</html>
